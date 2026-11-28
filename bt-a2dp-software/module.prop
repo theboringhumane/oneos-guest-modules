@@ -1,0 +1,6 @@
+id=bt_a2dp_software
+name=Bluetooth A2DP via vendor module (software)
+version=v1.0.0
+versionCode=100
+author=theboringhumane
+description=Routes Bluetooth A2DP through the vendor Bluetooth audio module with a software session and turns A2DP hardware offload off. Fixes connected-but-silent Bluetooth audio ("Rx device start failed with status -38").

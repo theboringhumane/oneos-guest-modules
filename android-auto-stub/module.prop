@@ -1,0 +1,6 @@
+id=android_auto_stub
+name=Android Auto stub (system app)
+version=v1.0.0
+versionCode=100
+author=theboringhumane
+description=Makes Android Auto a privileged system app in a OneOS guest system by adding this phone's own AndroidAutoStub.apk to product/priv-app. Fixes "communication error 22".
